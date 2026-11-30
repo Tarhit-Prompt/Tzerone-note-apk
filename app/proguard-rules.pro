@@ -1,0 +1,1 @@
+-keepclassmembers class com.tzerone.notes.NativeBridge { @android.webkit.JavascriptInterface <methods>; }

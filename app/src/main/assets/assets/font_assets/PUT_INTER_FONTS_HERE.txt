@@ -1,0 +1,10 @@
+The reference zip did not include the font files that styles.css references.
+Copy these 5 files into this folder (same names) to get the exact Inter typography:
+
+  Inter_18pt-Black.ttf
+  Inter_18pt-ExtraBold.ttf
+  Inter_18pt-Bold.ttf
+  Inter_18pt-Medium.ttf
+  Inter_18pt-Regular.ttf
+
+Until then the app falls back to the system font (same fallback the web app uses).
